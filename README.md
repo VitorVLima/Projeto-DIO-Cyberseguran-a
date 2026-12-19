@@ -24,22 +24,20 @@ Projeto desenvolvido para o desafio prático do bootcamp da **DIO (Digital Innov
 
 ### 2. Cenário 1: Força Bruta em FTP (Porta 21)
 - **Objetivo:** Testar credenciais contra o serviço FTP utilizando wordlists simples (`wordlists/usuarios.txt` e `wordlists/senhas.txt`).
-- **Resultado:** *(Insira aqui o que encontrou / print)*
-- **Evidência:**
+- **Resultado:** 
   ![Teste FTP](./images/ftp-teste.png)
 
 ### 3. Cenário 2: Automação em Formulário Web (DVWA)
 - **Objetivo:** Automatizar tentativas de login no formulário web da aplicação DVWA.
-- **Resultado:** *(Insira aqui o que encontrou / print)*
-- **Evidência:**
+- **Resultado:** 
+
   ![Teste DVWA](./images/dvwa-web-teste.png)
 
 ### 4. Cenário 3: Enumeração e Password Spraying em SMB (Portas 139/445)
 - **Objetivo:** Enumerar usuários e testar senhas comuns contra o serviço SMB.
-- **Resultado:** *(Insira aqui o que encontrou / print)*
-- **Evidência:**
+- **Resultado:** 
   ![Teste SMB](./images/smb-teste1.png)
-  ![Teste SMB](./images/smb-teste2.png)
+  ![Teste SMB2](./images/smbteste2.png)
 
 ---
 
